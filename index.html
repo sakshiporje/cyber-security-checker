@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Phishing & SSL Detector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🛡️ Cyber Security Scanner</h1>
+  <p>Detect phishing emails & check SSL certificates</p>
+
+  <!-- Phishing Email Detection -->
+  <div class="box">
+    <h2>📧 Phishing Email Detection</h2>
+    <textarea id="emailText" placeholder="Paste email content here..."></textarea>
+    <button onclick="checkPhishing()">Check Email</button>
+    <p id="emailResult"></p>
+  </div>
+
+  <!-- SSL Checker -->
+  <div class="box">
+    <h2>🔒 SSL Certificate Checker</h2>
+    <input type="text" id="urlInput" placeholder="Enter website URL (https://example.com)">
+    <button onclick="checkSSL()">Check SSL</button>
+    <p id="sslResult"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
